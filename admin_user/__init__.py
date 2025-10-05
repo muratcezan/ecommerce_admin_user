@@ -1,4 +1,4 @@
- """Admin User Package
+"""Admin User Package
 
 This package provides the admin user models and services for ecommerce projects.
 It depends on the shared_db package for database connection and SQLAlchemy setup.
